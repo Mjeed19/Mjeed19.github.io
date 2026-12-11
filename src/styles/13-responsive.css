@@ -34,7 +34,7 @@
  body{font-size:21px}.wrap{max-width:1840px}.hero{max-width:2300px}
  .nav{width:380px;top:36px}.nav-top{height:68px}.nav-top a{font-size:25px}.dots{width:50px;height:40px}.chip{height:40px;font-size:18px}.lang{top:46px}.lang a,.lang b{width:44px;height:40px;font-size:16px}
  .btn{height:52px;padding:0 24px;font-size:18px}.arrow{font-size:18px}.arrow svg{width:32px;height:32px}
- h3{font-size:38px}.lead{font-size:26px}.direction p{font-size:52px}
+ h3{font-size:38px}.lead{font-size:26px}.about .a2>p{font-size:25px}[lang=ar] .about .a2>p{font-size:22px}.direction p{font-size:52px}
  .proj h3{font-size:32px}.proj h3 img{width:48px;height:48px}.proj>p{font-size:19px}.proj .meta{font-size:17px}
  .job{min-height:500px;padding:34px}.job .date{font-size:18px}.job .peek{width:250px;inset-inline-end:-60px;bottom:-74px}.big{font-size:66px}.big small{font-size:18px}.job .txt{max-width:calc(100% - 140px)}
  .item b{font-size:24px}.item time{font-size:18px}.meta{font-size:18px}

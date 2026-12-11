@@ -55,7 +55,8 @@ export const paint = (y = scrollY) => {
   });
   if (els.top) {
     put(els.top, '--k', (100 - (g.max > 0 ? clamp(y / g.max) : 0) * 100).toFixed(0));
-    const show = y > vh * 0.9 && g.contactTop - y > vh * 0.85;
+    // Shows once the about section has passed, and hides before the contact rows so it never covers text.
+    const show = y > g.dTop - vh * 0.2 && g.contactTop - y > vh * 0.85;
     if (show !== els.top.classList.contains('show')) els.top.classList.toggle('show', show);
   }
 };
