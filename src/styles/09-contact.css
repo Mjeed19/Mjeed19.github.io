@@ -1,0 +1,14 @@
+/* Contact rows. */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px clamp(40px,6vw,96px);padding-block:var(--gap);position:relative;align-items:start}
+.ways{display:grid}.ways li{position:relative}
+.way{--bx:min(22px,calc(var(--pad) - 6px));position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 20px;margin-inline:calc(-1*var(--bx));padding:22px var(--bx);border-radius:18px;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:background .45s var(--out),color .3s,scale .25s var(--out)}
+.way::before,.ways li:last-child .way::after{content:"";position:absolute;inset-inline:var(--bx);top:0;height:1px;background:var(--line);transition:opacity .3s}.ways li:last-child .way::after{top:auto;bottom:0}
+.way .k{grid-column:1;display:flex;align-items:center;gap:8px;color:var(--soft);font-size:15px}.way .k svg{width:17px;height:17px;color:var(--orange)}
+.way b{grid-column:1;font-size:clamp(22px,2.3vw,30px);line-height:1.25;font-weight:600;letter-spacing:-.02em;text-align:start}
+.way .ic{grid-column:2;grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);transition:background .3s,color .3s,border-color .3s,rotate .45s var(--spring)}.way .ic svg{width:14px;height:14px}[dir=rtl] .way .ic svg{transform:scaleX(-1)}
+.way.main .ic{background:var(--ink);color:#faf7f3;border-color:var(--ink)}
+.way:active{scale:.985}
+@media(hover:hover){.way:hover{background:#111 url(img/grain.png);color:#f7f5f0}.way:hover .k{color:#b5b2ab}.way:hover .ic{background:var(--orange);border-color:var(--orange);color:#111;rotate:45deg}[dir=rtl] .way:hover .ic{rotate:-45deg}.way:hover::before,.way:hover::after,.ways li:hover+li .way::before{opacity:0}}
+.way:focus-visible{background:#111;color:#f7f5f0;outline:2px solid var(--orange);outline-offset:2px}
+.talk{position:relative;align-self:stretch}.talk p{margin-top:16px;max-width:36ch;color:var(--soft);font-size:clamp(18px,1.6vw,22px);line-height:1.45}[lang=ar] .talk p{line-height:1.8}
+.contact .ring{--s:54px;inset-inline-end:12%;bottom:8%}

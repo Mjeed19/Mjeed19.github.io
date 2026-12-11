@@ -1,0 +1,16 @@
+/* Footer, visitor counter, back-to-top button and toast. */
+footer{background:#111;color:#f7f5f0;overflow:clip;container-type:inline-size}
+.foot{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) max-content;gap:40px;padding-block:100px 40px;align-items:end}
+.foot strong{font-size:clamp(36px,4.3vw,62px);line-height:1.06;font-weight:600;letter-spacing:-.025em;max-width:9em;text-wrap:balance}[lang=ar] .foot strong{letter-spacing:0;line-height:1.4;font-size:clamp(28px,3.2vw,46px)}
+.count{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:30px;color:#c9c6bf;font-size:16px;line-height:1.4}.count i{position:relative;width:9px;height:9px;border-radius:50%;background:#ff7a12;flex:none}.count i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#ff7a12;animation:ping 2.2s ease-out infinite}.count b{font-size:clamp(32px,3.2vw,46px);line-height:1;font-weight:600;letter-spacing:-.03em;color:#ff8a2a;font-variant-numeric:tabular-nums}.count[data-ns]:not(.on){visibility:hidden}.count.later b{display:none}
+@keyframes ping{0%{transform:scale(1);opacity:.55}75%,100%{transform:scale(3.4);opacity:0}}
+.foot h3{font-size:20px;margin-bottom:12px}.foot ul{display:flex;flex-wrap:wrap;gap:8px}.tel{direction:ltr;unicode-bidi:isolate}.foot .mail{overflow-wrap:anywhere;text-underline-offset:4px;display:inline-block;padding-block:8px}
+.mark{font-size:12.4cqw;font-weight:800;line-height:.8;text-transform:uppercase;text-align:center;color:#2b2b2b;letter-spacing:-.025em;margin-bottom:-.14em;white-space:nowrap;user-select:none}[lang=ar] .mark{font-size:18cqw;letter-spacing:0;line-height:1.36;margin-bottom:0}
+.toast{position:fixed;z-index:30;bottom:24px;left:50%;transform:translate(-50%,90px);background:#111;color:#fff;border-radius:8px;padding:14px 20px;transition:transform .35s,visibility .35s;visibility:hidden;max-width:calc(100vw - 40px)}.toast.on{transform:translate(-50%,0);visibility:visible}
+.foot .up{background:var(--orange);color:#111}.foot .up svg{width:14px;height:14px;margin-inline-start:6px}[lang=ar] .way b{letter-spacing:0}[lang=ar] .way b[dir=ltr]{text-align:right}
+.totop{position:fixed;z-index:19;bottom:22px;inset-inline-end:18px;width:46px;height:46px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:var(--ink);color:#faf7f3;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(16px) scale(.85);transition:opacity .35s,visibility .35s,transform .5s var(--spring),background .3s,color .3s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop .prog{position:absolute;inset:0;width:100%;height:100%;rotate:-90deg}.totop .prog circle{fill:none;stroke:rgba(255,255,255,.16);stroke-width:2.2}
+.totop .prog .bar{stroke:var(--orange);stroke-dasharray:100;stroke-dashoffset:var(--k,100);stroke-linecap:round}
+.totop .arr{width:18px;height:18px;transition:transform .45s var(--spring)}@media(hover:hover){.totop:hover .arr{transform:translateY(-3px)}}
+.totop:focus-visible{outline:2px solid var(--orange);outline-offset:3px}

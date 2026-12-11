@@ -1,0 +1,609 @@
+media:
+- name: images
+  label: الصور
+  input: public/img
+  output: img
+  categories:
+  - image
+- name: documents
+  label: الملفات
+  input: public/files
+  output: files
+  categories:
+  - document
+content:
+- name: en
+  label: المحتوى الإنجليزي
+  type: file
+  path: content/en.json
+  fields:
+  - name: seoTitle
+    label: عنوان الصفحة في قوقل
+    type: string
+  - name: seoDescription
+    label: وصف الصفحة في قوقل
+    type: text
+  - name: hero
+    label: الواجهة
+    type: object
+    fields:
+    - name: name
+      label: الاسم
+      type: string
+    - name: title
+      label: المسمى
+      type: string
+    - name: place
+      label: المدينة
+      type: string
+    - name: status
+      label: الحالة
+      type: string
+  - name: about
+    label: نبذة عني
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: lead
+      label: الجملة الرئيسية
+      type: text
+    - name: text
+      label: الفقرات
+      type: text
+      list: true
+    - name: facts
+      label: أهم المعلومات
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: العنوان
+        type: string
+      - name: value
+        label: القيمة
+        type: string
+  - name: direction
+    label: توجهي وخطوتي الجاية
+    type: text
+  - name: projects
+    label: المشاريع
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: items
+      label: المشاريع
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: الاسم
+        type: string
+      - name: text
+        label: الوصف
+        type: text
+      - name: meta
+        label: الدور والأدوات
+        type: string
+      - name: image
+        label: الصورة
+        type: image
+      - name: icon
+        label: الرمز الصغير
+        type: image
+      - name: link
+        label: رابط GitHub
+        type: string
+      - name: demo
+        label: رابط التجربة الحية
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: role
+        label: دوري
+        type: string
+      - name: context
+        label: السياق
+        type: text
+      - name: tools
+        label: الأدوات
+        type: string
+        list: true
+      - name: sections
+        label: أقسام التفاصيل
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: العنوان
+          type: string
+        - name: text
+          label: النص
+          type: text
+      - name: results
+        label: النتائج
+        type: object
+        list: true
+        fields:
+        - name: value
+          label: الرقم
+          type: string
+        - name: label
+          label: الوصف
+          type: text
+  - name: experience
+    label: الخبرات والقيادة
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: items
+      label: الخبرات
+      type: object
+      list: true
+      fields:
+      - name: role
+        label: الدور
+        type: string
+      - name: org
+        label: الجهة
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: place
+        label: المكان
+        type: string
+      - name: metric
+        label: الرقم البرتقالي (اختياري)
+        type: string
+      - name: metricLabel
+        label: وصف الرقم
+        type: string
+      - name: text
+        label: الوصف
+        type: text
+      - name: shape
+        label: الشكل في الزاوية
+        type: image
+      - name: points
+        label: ما قمت به (نقاط)
+        type: text
+        list: true
+      - name: path
+        label: التدرج
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: المنصب
+          type: string
+        - name: date
+          label: التاريخ
+          type: string
+      - name: partners
+        label: الجهات الشريكة (مجموعات)
+        type: object
+        list: true
+        fields:
+        - name: group
+          label: اسم المجموعة
+          type: string
+        - name: names
+          label: الجهات
+          type: string
+          list: true
+      - name: partnersNote
+        label: سطر تحت الجهات (اختياري)
+        type: string
+      - name: sections
+        label: أقسام إضافية
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: العنوان
+          type: string
+        - name: text
+          label: النص
+          type: text
+      - name: link
+        label: رابط الموقع
+        type: string
+  - name: skills
+    label: المهارات
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: items
+      label: المجموعات
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: الاسم
+        type: string
+      - name: list
+        label: المهارات
+        type: string
+        list: true
+  - name: education
+    label: التعليم والشهادات
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: degreesLabel
+      label: عنوان عمود التعليم
+      type: string
+    - name: certificatesLabel
+      label: عنوان عمود الشهادات
+      type: string
+    - name: items
+      label: التعليم
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: الاسم
+        type: string
+      - name: org
+        label: الجهة
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: note
+        label: ملاحظة (اختياري)
+        type: text
+    - name: certificates
+      label: الشهادات
+      type: object
+      list: true
+      fields:
+      - name: group
+        label: 'المجموعة (مثل: الذكاء الاصطناعي والبيانات)'
+        type: string
+      - name: name
+        label: الاسم
+        type: string
+      - name: org
+        label: الجهة
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: note
+        label: ملاحظة (اختياري)
+        type: text
+  - name: contact
+    label: التواصل
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: text
+      label: النص
+      type: text
+- name: ar
+  label: المحتوى العربي
+  type: file
+  path: content/ar.json
+  fields:
+  - name: seoTitle
+    label: عنوان الصفحة في قوقل
+    type: string
+  - name: seoDescription
+    label: وصف الصفحة في قوقل
+    type: text
+  - name: hero
+    label: الواجهة
+    type: object
+    fields:
+    - name: name
+      label: الاسم
+      type: string
+    - name: title
+      label: المسمى
+      type: string
+    - name: place
+      label: المدينة
+      type: string
+    - name: status
+      label: الحالة
+      type: string
+  - name: about
+    label: نبذة عني
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: lead
+      label: الجملة الرئيسية
+      type: text
+    - name: text
+      label: الفقرات
+      type: text
+      list: true
+    - name: facts
+      label: أهم المعلومات
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: العنوان
+        type: string
+      - name: value
+        label: القيمة
+        type: string
+  - name: direction
+    label: توجهي وخطوتي الجاية
+    type: text
+  - name: projects
+    label: المشاريع
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: items
+      label: المشاريع
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: الاسم
+        type: string
+      - name: text
+        label: الوصف
+        type: text
+      - name: meta
+        label: الدور والأدوات
+        type: string
+      - name: image
+        label: الصورة
+        type: image
+      - name: icon
+        label: الرمز الصغير
+        type: image
+      - name: link
+        label: رابط GitHub
+        type: string
+      - name: demo
+        label: رابط التجربة الحية
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: role
+        label: دوري
+        type: string
+      - name: context
+        label: السياق
+        type: text
+      - name: tools
+        label: الأدوات
+        type: string
+        list: true
+      - name: sections
+        label: أقسام التفاصيل
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: العنوان
+          type: string
+        - name: text
+          label: النص
+          type: text
+      - name: results
+        label: النتائج
+        type: object
+        list: true
+        fields:
+        - name: value
+          label: الرقم
+          type: string
+        - name: label
+          label: الوصف
+          type: text
+  - name: experience
+    label: الخبرات والقيادة
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: items
+      label: الخبرات
+      type: object
+      list: true
+      fields:
+      - name: role
+        label: الدور
+        type: string
+      - name: org
+        label: الجهة
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: place
+        label: المكان
+        type: string
+      - name: metric
+        label: الرقم البرتقالي (اختياري)
+        type: string
+      - name: metricLabel
+        label: وصف الرقم
+        type: string
+      - name: text
+        label: الوصف
+        type: text
+      - name: shape
+        label: الشكل في الزاوية
+        type: image
+      - name: points
+        label: ما قمت به (نقاط)
+        type: text
+        list: true
+      - name: path
+        label: التدرج
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: المنصب
+          type: string
+        - name: date
+          label: التاريخ
+          type: string
+      - name: partners
+        label: الجهات الشريكة (مجموعات)
+        type: object
+        list: true
+        fields:
+        - name: group
+          label: اسم المجموعة
+          type: string
+        - name: names
+          label: الجهات
+          type: string
+          list: true
+      - name: partnersNote
+        label: سطر تحت الجهات (اختياري)
+        type: string
+      - name: sections
+        label: أقسام إضافية
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: العنوان
+          type: string
+        - name: text
+          label: النص
+          type: text
+      - name: link
+        label: رابط الموقع
+        type: string
+  - name: skills
+    label: المهارات
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: items
+      label: المجموعات
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: الاسم
+        type: string
+      - name: list
+        label: المهارات
+        type: string
+        list: true
+  - name: education
+    label: التعليم والشهادات
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: degreesLabel
+      label: عنوان عمود التعليم
+      type: string
+    - name: certificatesLabel
+      label: عنوان عمود الشهادات
+      type: string
+    - name: items
+      label: التعليم
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: الاسم
+        type: string
+      - name: org
+        label: الجهة
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: note
+        label: ملاحظة (اختياري)
+        type: text
+    - name: certificates
+      label: الشهادات
+      type: object
+      list: true
+      fields:
+      - name: group
+        label: 'المجموعة (مثل: الذكاء الاصطناعي والبيانات)'
+        type: string
+      - name: name
+        label: الاسم
+        type: string
+      - name: org
+        label: الجهة
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: note
+        label: ملاحظة (اختياري)
+        type: text
+  - name: contact
+    label: التواصل
+    type: object
+    fields:
+    - name: heading
+      label: العنوان
+      type: string
+    - name: text
+      label: النص
+      type: text
+- name: settings
+  label: الصورة والسيرة والروابط
+  type: file
+  path: content/settings.json
+  fields:
+  - name: email
+    label: الإيميل
+    type: string
+  - name: phone
+    label: الجوال
+    type: string
+  - name: linkedin
+    label: رابط LinkedIn
+    type: string
+  - name: github
+    label: رابط GitHub
+    type: string
+  - name: photo
+    label: الصورة الأمامية
+    type: image
+  - name: photoBack
+    label: الصورة الخلفية
+    type: image
+  - name: cv
+    label: ملف السيرة PDF
+    type: file
+    options:
+      media: documents
+  - name: counter
+    label: مفتاح عداد الزوار
+    type: string

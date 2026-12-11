@@ -1,0 +1,459 @@
+{
+  "seoTitle": "Abdulmajeed Aljuhani, AI Engineering & Data Science",
+  "seoDescription": "Portfolio of Abdulmajeed Aljuhani, a senior IT student in Riyadh specializing in AI engineering and data science. Projects, results, experience and contact.",
+  "hero": {
+    "name": "Abdulmajeed",
+    "title": "AI Engineering & Data Science",
+    "place": "Riyadh, Saudi Arabia",
+    "status": "Open to a co-op from June 2027"
+  },
+  "about": {
+    "heading": "Hey!",
+    "lead": "I'm Abdulmajeed, a senior IT student specializing in AI Engineering and Data Science.",
+    "text": [
+      "I develop end-to-end intelligent solutions: from data collection, processing and analysis to model development, evaluation and application integration.",
+      "I combine technical expertise, analytical thinking and business understanding, which I built leading partnerships for a fintech exhibition and a university tech club."
+    ],
+    "facts": [
+      {
+        "label": "Degree",
+        "value": "BSc Information Technology"
+      },
+      {
+        "label": "GPA",
+        "value": "4.53 / 5"
+      },
+      {
+        "label": "Graduating",
+        "value": "January 2028"
+      }
+    ]
+  },
+  "direction": "My goal is to leave a meaningful and lasting impact through data and AI solutions. My next step is a co-op from June 2027.",
+  "projects": {
+    "heading": "Projects",
+    "items": [
+      {
+        "name": "Safe Zone",
+        "text": "A RAG system that grades how university security staff respond to incidents, against 55 official policy steps.",
+        "meta": "Evaluation & Testing Engineer, team of 7. Samsung Innovation Campus, Nov to Dec 2026",
+        "image": "img/safe.webp",
+        "icon": "img/sym-safe.webp",
+        "link": "",
+        "demo": "",
+        "date": "Nov to Dec 2026",
+        "role": "Evaluation & Testing Engineer",
+        "context": "Team capstone of the Samsung Innovation Campus AI Program (Group 25, 7 members), presented to a judging panel.",
+        "tools": [
+          "Python",
+          "OpenAI API (gpt-4o-mini)",
+          "LangChain",
+          "FAISS",
+          "Sentence-Transformers (MiniLM)",
+          "FastAPI",
+          "Streamlit"
+        ],
+        "sections": [
+          {
+            "title": "How it works",
+            "text": "The trainee picks one of 12 incidents and writes a response. The system checks each action against 55 official KSU and NBU policy steps and shows what is correct, missing and dangerous."
+          },
+          {
+            "title": "What I built",
+            "text": "A 38-case hand-labeled test set, a 43-query labeled retrieval set, a keyword baseline, evaluation scripts and failure analysis, documented on GitHub and in the final report."
+          }
+        ],
+        "results": [
+          {
+            "value": "10/10",
+            "label": "unsafe actions detected (keyword baseline: 0/10)"
+          },
+          {
+            "value": "97.7%",
+            "label": "retrieval top-1 (top-3: 100%, baseline top-1: 88.4%)"
+          },
+          {
+            "value": "100%",
+            "label": "agreement with human labels"
+          },
+          {
+            "value": "100%",
+            "label": "citation accuracy"
+          },
+          {
+            "value": "3/3",
+            "label": "prompt-injection attacks resisted"
+          },
+          {
+            "value": "97.4%",
+            "label": "output consistency across 3 runs"
+          },
+          {
+            "value": "3.7 s",
+            "label": "per evaluation"
+          },
+          {
+            "value": "6/6",
+            "label": "targets met"
+          }
+        ]
+      },
+      {
+        "name": "Athar",
+        "text": "A five-agent AI system that investigates financial fraud across 517K+ Enron emails.",
+        "meta": "Python, NLP, RAG, NetworkX. Sep 2026",
+        "image": "img/athar.webp",
+        "icon": "img/sym-athar.webp",
+        "link": "",
+        "demo": "",
+        "date": "Sep 2026",
+        "role": "",
+        "context": "",
+        "tools": [
+          "Python",
+          "NLP",
+          "RAG",
+          "NetworkX"
+        ],
+        "sections": [
+          {
+            "title": "What it does",
+            "text": "Flags unusual activity and maps suspect networks across 517K+ Enron emails, answers investigator questions with cited emails and builds chain of custody reports."
+          },
+          {
+            "title": "Approach",
+            "text": "RAG, a knowledge graph of suspect networks, behavioral anomaly detection and automated chain-of-custody reporting."
+          },
+          {
+            "title": "Who it's for",
+            "text": "Compliance and investigation teams at banks, oil and gas companies, telecoms and forensic consultancies."
+          }
+        ],
+        "results": [
+          {
+            "value": "517K+",
+            "label": "Enron emails analyzed"
+          },
+          {
+            "value": "5",
+            "label": "AI agents working together"
+          }
+        ]
+      },
+      {
+        "name": "Masar",
+        "text": "A bilingual career platform that matches users to data science and AI career paths using 105K+ real salary records.",
+        "meta": "React.js, Python, n8n. SDAIA Academy bootcamp, Aug 2026",
+        "image": "img/masar.webp",
+        "icon": "img/sym-masar.webp",
+        "link": "https://github.com/Mjeed19/FinalProjectSdaia-Masar",
+        "demo": "https://finalprojectsdaia-masar-1.onrender.com",
+        "date": "Aug 2026",
+        "role": "",
+        "context": "Final project of the SDAIA Academy Vibe Coding Bootcamp.",
+        "tools": [
+          "React.js",
+          "Python",
+          "n8n"
+        ],
+        "sections": [
+          {
+            "title": "Features",
+            "text": "Personalized path recommendations, realistic salary predictions, skill roadmaps and an Arabic and English chatbot. The data comes from Kaggle."
+          },
+          {
+            "title": "Concepts used",
+            "text": "Agentic engineering, prompt engineering, vibe coding, n8n, LLMs, PRD documentation and security rules."
+          }
+        ],
+        "results": [
+          {
+            "value": "105K+",
+            "label": "real salary records"
+          }
+        ]
+      },
+      {
+        "name": "Awla",
+        "text": "An app that ranks excavation reports by risk, density and recurrence, so the highest-impact cases are handled first.",
+        "meta": "React.js, Supabase. Tuwaiq Academy hackathon, Mar 2026",
+        "image": "img/awla.webp",
+        "icon": "img/sym-awla.webp",
+        "link": "https://github.com/Mjeed19/balagh-thaki",
+        "demo": "",
+        "date": "Mar 2026",
+        "role": "Proposed the idea and built the front end",
+        "context": "Tuwaiq Academy Vibe Coding Hackathon 2026, proposed as an add-on to the Riyadh Municipality \"Madinaty\" app.",
+        "tools": [
+          "React.js",
+          "Supabase",
+          "Figma",
+          "HTML5",
+          "Replit"
+        ],
+        "sections": [
+          {
+            "title": "Features",
+            "text": "Report submission with location and category, an automatic priority score for each excavation, report status tracking, a priority-ranked dashboard and a responsive interface."
+          }
+        ],
+        "results": [
+          {
+            "value": "3",
+            "label": "priority factors: risk, density and recurrence"
+          }
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "heading": "Skills",
+    "items": [
+      {
+        "name": "Programming",
+        "list": [
+          "Python",
+          "SQL",
+          "Java"
+        ]
+      },
+      {
+        "name": "AI & Machine Learning",
+        "list": [
+          "Machine Learning",
+          "Deep Learning",
+          "Model Evaluation",
+          "NLP",
+          "LLMs",
+          "RAG",
+          "Prompt Engineering"
+        ]
+      },
+      {
+        "name": "Data Science",
+        "list": [
+          "Power BI",
+          "EDA",
+          "Data Cleaning",
+          "Data Visualization"
+        ]
+      },
+      {
+        "name": "Libraries",
+        "list": [
+          "pandas",
+          "NumPy",
+          "scikit-learn",
+          "Matplotlib",
+          "Seaborn"
+        ]
+      },
+      {
+        "name": "Tools",
+        "list": [
+          "Git",
+          "GitHub",
+          "Jupyter",
+          "Google Colab",
+          "Supabase",
+          "n8n",
+          "Google Compute Engine"
+        ]
+      },
+      {
+        "name": "Business",
+        "list": [
+          "Partnership Development",
+          "Business Negotiation",
+          "Stakeholder Management"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Experience & Leadership",
+    "items": [
+      {
+        "role": "Partnerships Lead",
+        "org": "Rawafid Fintech Exhibition",
+        "date": "Jan to May 2026",
+        "place": "Riyadh",
+        "metric": "SAR 102K",
+        "metricLabel": "in sponsorships from 23 corporate partners",
+        "text": "Built the sponsorship website, which reached 2,700 visitors, and organized 15 workshops for 1,400 participants.",
+        "shape": "img/big-bars.webp",
+        "points": [
+          "Secured SAR 102,000 in sponsorships from 23 corporate partners.",
+          "Built the sponsorship website from scratch with HTML, CSS and JavaScript, reaching 2,700 visitors.",
+          "Led 600+ volunteer hours and organized 15 workshops for 1,400 participants.",
+          "Facilitated 200+ job and training opportunities through partner organizations.",
+          "Designed the site's sponsorship tiers (SAR 6,000 to 24,000), contact form and WhatsApp button."
+        ],
+        "path": [],
+        "sections": [],
+        "link": "https://rawafid-fintech.netlify.app",
+        "partners": [
+          {
+            "group": "Banking & investment",
+            "names": [
+              "Alinma Bank",
+              "Sahm Capital",
+              "Falak Investment Hub"
+            ]
+          },
+          {
+            "group": "Government & professional bodies",
+            "names": [
+              "General Authority for Competition",
+              "SOCPA",
+              "Institute of Public Administration",
+              "CFA Institute"
+            ]
+          },
+          {
+            "group": "Tech & education",
+            "names": [
+              "Zid",
+              "Olo Academy"
+            ]
+          }
+        ],
+        "partnersNote": "And other partners, 23 in total."
+      },
+      {
+        "role": "President",
+        "org": "TechNation Club, Imam University",
+        "date": "Aug 2026 to now",
+        "place": "Riyadh",
+        "metric": "SAR 50K+",
+        "metricLabel": "in sponsorships for three hackathon initiatives",
+        "text": "Organized three hackathon qualification initiatives and partnered with EYouth, an IBM partner, to offer students AI courses.",
+        "shape": "img/big-spark.webp",
+        "points": [
+          "Organized three Hackathon Qualification Initiatives, securing SAR 50,000+ in sponsorships, including SAR 30,000 from the Literature, Publishing and Translation Commission and prizes from Cyberani Academy.",
+          "Partnered with EYouth, an IBM partner, to offer students AI courses while generating revenue for the club.",
+          "Represented the club at a Monsha'at roundtable that brought decision makers together with student club presidents from universities across the Kingdom.",
+          "Organized the club's first company visit."
+        ],
+        "path": [
+          {
+            "title": "PR Manager",
+            "date": "Sep 2025"
+          },
+          {
+            "title": "Vice President",
+            "date": "May 2026"
+          },
+          {
+            "title": "President",
+            "date": "Aug 2026"
+          }
+        ],
+        "sections": [],
+        "link": "",
+        "partners": [],
+        "partnersNote": ""
+      },
+      {
+        "role": "Sales & Presales Intern",
+        "org": "Kafaat Digital Transformation (KDX)",
+        "date": "Oct to Nov 2026",
+        "place": "Riyadh, hybrid",
+        "metric": "",
+        "metricLabel": "",
+        "text": "Researched target entities and matched their needs with KDX's digital transformation solutions, including GitLab.",
+        "shape": "img/big-bubble.webp",
+        "points": [
+          "Researched target entities and matched their needs with KDX's digital transformation solutions, including GitLab.",
+          "Earned the GitLab Professional Sales Accreditation for Partners (Oct 2026)."
+        ],
+        "path": [],
+        "sections": [],
+        "link": "",
+        "partners": [],
+        "partnersNote": ""
+      }
+    ]
+  },
+  "education": {
+    "heading": "Education & Certificates",
+    "degreesLabel": "Education",
+    "certificatesLabel": "Training & certificates",
+    "items": [
+      {
+        "name": "BSc Information Technology",
+        "org": "Imam Mohammad Ibn Saud Islamic University",
+        "date": "Expected Jan 2028",
+        "note": "GPA 4.53 / 5. Co-op training from June 2027, then Graduation Project 2."
+      },
+      {
+        "name": "BSc Mathematics, transferred to IT",
+        "org": "King Saud University",
+        "date": "Aug 2022 to Jul 2023",
+        "note": ""
+      }
+    ],
+    "certificates": [
+      {
+        "group": "AI & Data",
+        "name": "Artificial Intelligence Program",
+        "org": "Samsung Innovation Campus, 9 weeks",
+        "date": "Sep to Dec 2026",
+        "note": "Statistics, machine learning, deep learning, NLP, LLMs and RAG. Team capstone: Safe Zone."
+      },
+      {
+        "group": "AI & Data",
+        "name": "Data Science & Artificial Intelligence",
+        "org": "Tuwaiq Academy, Satr platform, 27 hours",
+        "date": "Aug 2026",
+        "note": ""
+      },
+      {
+        "group": "AI & Data",
+        "name": "Vibe Coding Bootcamp",
+        "org": "SDAIA Academy, 40 hours",
+        "date": "Aug 2026",
+        "note": ""
+      },
+      {
+        "group": "Business & professional skills",
+        "name": "Forward Program",
+        "org": "McKinsey.org",
+        "date": "Dec 2026",
+        "note": "Problem solving, communication and digital skills."
+      },
+      {
+        "group": "Business & professional skills",
+        "name": "Professional Sales Accreditation for Partners",
+        "org": "GitLab",
+        "date": "Oct 2026",
+        "note": ""
+      },
+      {
+        "group": "Cloud & app development",
+        "name": "iOS App Development with Kotlin Multiplatform",
+        "org": "Elm, 3 days",
+        "date": "Jun 2026",
+        "note": ""
+      },
+      {
+        "group": "Cloud & app development",
+        "name": "Cloud Computing with Google Compute Engine",
+        "org": "Tuwaiq Academy",
+        "date": "Sep 2025",
+        "note": "Credential ID Nq1zwOa"
+      },
+      {
+        "group": "Cloud & app development",
+        "name": "iOS Application Programming Fundamentals with Swift",
+        "org": "Tuwaiq Academy",
+        "date": "Aug 2025",
+        "note": "Credential ID BJAInZ2"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's talk",
+    "text": "Have a co-op place, a project or a question? Write to me here."
+  }
+}

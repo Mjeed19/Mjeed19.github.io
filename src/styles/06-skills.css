@@ -1,0 +1,5 @@
+/* Skills rows. */
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px 40px;padding-block:30px}
+.row h3{display:flex;align-items:center}.row h3::before{content:"";width:0;height:20px;background:url(img/ball.webp) center/20px no-repeat;opacity:0;transition:.35s cubic-bezier(.2,.8,.2,1)}
+@media(hover:hover){.row:hover h3::before{width:32px;opacity:1}}
+.tags{display:flex;flex-wrap:wrap;justify-content:flex-end;color:var(--soft)}.tags li:not(:last-child)::after{content:"•";margin-inline:10px;color:var(--ink)}

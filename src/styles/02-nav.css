@@ -1,0 +1,15 @@
+/* Menu and language switch (fixed at the top). */
+.nav{position:fixed;z-index:20;top:30px;left:50%;width:320px;transform:translateX(-50%);background:var(--ink);color:#faf7f3;border-radius:20px;box-shadow:0 0 0 1px rgba(255,255,255,.14);overflow:hidden}
+.nav-top{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 16px}
+.nav-top a{font-weight:600;font-size:22px;letter-spacing:-.04em;text-decoration:none;padding-block:8px}[lang=ar] .nav-top a{letter-spacing:0;font-size:20px}
+.dots{position:relative;width:44px;height:36px;border:0;border-radius:8px;background:#faf7f3;cursor:pointer;display:grid;place-items:center;transition:background .25s}
+.dots i,.dots i::before,.dots i::after{width:4px;height:4px;border-radius:2px;background:var(--ink);transition:transform .45s var(--spring),width .3s,height .3s,opacity .2s}.dots i{position:relative;display:block}.dots i::before,.dots i::after{content:"";position:absolute;inset:0 auto auto 0}
+.dots i::before{transform:translateX(-7px)}.dots i::after{transform:translateX(7px)}
+.open .dots i{width:15px;height:2px;transform:rotate(45deg)}.open .dots i::before{width:15px;height:2px;transform:rotate(90deg)}.open .dots i::after{opacity:0;transform:none}
+.links{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--spring)}.open .links{grid-template-rows:1fr}
+.links ul{overflow:hidden;visibility:hidden;transition:visibility .4s;display:grid;justify-items:start;gap:10px;padding-inline:16px}.links ul::before,.links ul::after{content:"";height:0}.links ul::after{height:6px}
+.open .links ul{visibility:visible}
+.links li{opacity:0;transform:translate(-14px,8px) rotate(-5deg);transition:opacity .2s,transform .3s}[dir=rtl] .links li{transform:translate(14px,8px) rotate(5deg)}
+.open .links li{opacity:1;transform:none;transition:opacity .35s,transform .6s var(--spring);transition-delay:calc(60ms + var(--n)*45ms)}
+.lang{position:fixed;z-index:21;top:38px;right:var(--pad);display:flex;gap:2px;padding:5px;border-radius:13px;background:var(--ink);box-shadow:0 0 0 1px rgba(255,255,255,.14);font:500 14px/1 Archivo,Alexandria,sans-serif;letter-spacing:0;direction:ltr}
+.lang a,.lang b{position:relative;display:grid;place-items:center;width:38px;height:34px;border-radius:8px;color:#faf7f3;text-decoration:none;font-weight:500}.lang b{background:#faf7f3;color:var(--ink)}
