@@ -11,4 +11,6 @@ addEventListener('load', () => (window.requestIdleCallback || setTimeout)(() => 
   const href = document.querySelector('.lang a')?.getAttribute('href');
   if (!href) return;
   const l = document.createElement('link'); l.rel = 'prefetch'; l.href = href; document.head.append(l);
+  // Load and decode the pictures inside the details panels now, so a panel opens without a hitch.
+  document.querySelectorAll('dialog img[loading="lazy"]').forEach((i) => { i.loading = 'eager'; i.decode?.().catch(() => {}); });
 }, { timeout: 3000 }));

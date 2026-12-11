@@ -4,7 +4,7 @@ import { esc, url, each, roll } from '../helpers.mjs';
 export const hero = ({ c, t, set, preview }) => {
   // Without a CV file (or in the preview) the button shows a short note instead of downloading.
   const cv = url(set.cv) && !preview
-    ? `<a class="btn" href="${url(set.cv)}" download aria-label="${t.cv}">${roll(t.cv)}</a>`
+    ? `<a class="btn" href="${url(set.cv)}" download="${esc(set.cv.split('/').pop())}" aria-label="${t.cv}">${roll(t.cv)}</a>`
     : `<button class="btn" type="button" aria-label="${t.cv}" data-soon="${preview ? t.live : t.soon}">${roll(t.cv)}</button>`;
   return `<div class="top" id="home">
 <div class="stage"><div class="pin"><div class="card"><img src="${url(set.photo)}" alt="${t.photo}" width="771" height="874" fetchpriority="high"><img src="${url(set.photoBack || set.photo)}" alt="" width="771" height="874"></div></div></div>

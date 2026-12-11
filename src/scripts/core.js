@@ -8,7 +8,7 @@ export const clamp = (n) => Math.min(1, Math.max(0, n));
 export const els = {};
 
 // Network calls give up after a few seconds, so nothing on the page ever waits on a slow service.
-export const fetchQuick = (url, ms = 4000) => fetch(url, AbortSignal.timeout ? { signal: AbortSignal.timeout(ms) } : {});
+export const fetchQuick = (url, ms = 4000, opts = {}) => fetch(url, AbortSignal.timeout ? { ...opts, signal: AbortSignal.timeout(ms) } : opts);
 
 let toastTimer;
 export const toast = (text) => {
