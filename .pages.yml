@@ -581,6 +581,12 @@ content:
   type: file
   path: content/settings.json
   fields:
+  - name: siteUrl
+    label: عنوان الموقع (غيّره لو ربطت دومين)
+    type: string
+  - name: shareImage
+    label: صورة المشاركة (1200×630)
+    type: image
   - name: email
     label: الإيميل
     type: string

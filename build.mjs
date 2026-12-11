@@ -9,6 +9,7 @@ import { loadJson, checkFiles, checkRequired } from './src/build/content.mjs';
 import { ui } from './src/templates/i18n.mjs';
 import { profile } from './src/templates/profile.mjs';
 import { page } from './src/templates/page.mjs';
+import { notFound, robots, sitemap } from './src/templates/notfound.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const at = (p) => join(root, p);
@@ -35,7 +36,13 @@ try {
   mkdirSync(at('dist'));
   cpSync(at('public'), at('dist'), { recursive: true });
   for (const [lang, file] of Object.entries(pages)) writeFileSync(at(`dist/${file}`), html[lang]);
-  console.log('Built dist/index.html and dist/ar.html');
+  writeFileSync(at('dist/404.html'), notFound(shared));
+  const base = (set.siteUrl || '').replace(/\/+$/, '');
+  if (base) {
+    writeFileSync(at('dist/robots.txt'), robots(base));
+    writeFileSync(at('dist/sitemap.xml'), sitemap(base, new Date().toISOString().slice(0, 10)));
+  }
+  console.log('Built dist/index.html, dist/ar.html, 404.html' + (shared.set.siteUrl ? ', robots.txt and sitemap.xml' : ''));
 } catch (e) {
   console.error(`Build stopped: ${e.message}`);
   process.exit(1);
