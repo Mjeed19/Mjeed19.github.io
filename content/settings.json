@@ -1,12 +1,12 @@
 {
   "siteUrl": "https://mjeed19.github.io",
-  "shareImage": "img/share.jpg",
+  "shareImage": "img/share-card.jpg",
   "email": "abdulmajeedaljuhani.12@gmail.com",
   "phone": "0534831944",
   "linkedin": "https://www.linkedin.com/in/abdulmajeed-aljuhani-a94702240",
   "github": "https://github.com/Mjeed19",
-  "photo": "img/me-photo.webp",
-  "photoBack": "img/me-photo.webp",
+  "photo": "img/me-portrait.webp",
+  "photoBack": "img/me-portrait.webp",
   "cv": "files/Abdulmajeed_Aljuhani_CV.pdf",
   "counter": "abdulmajeed-aljuhani-portfolio/visits"
 }
